@@ -1,0 +1,18 @@
+Sentence,Sentiment,Confidence
+I love Artificial Intelligence.,POSITIVE,0.9994
+This internship is amazing.,POSITIVE,0.9999
+Python is an excellent programming language.,POSITIVE,0.9998
+The workshop was very informative.,POSITIVE,0.9996
+I hate waiting in traffic.,NEGATIVE,0.9965
+The movie was terrible.,NEGATIVE,0.9998
+This food tastes awful.,NEGATIVE,0.9995
+The service was disappointing.,NEGATIVE,0.9997
+Today is Wednesday.,POSITIVE,0.9886
+The meeting starts at 10 AM.,POSITIVE,0.9848
+The laptop is on the table.,NEGATIVE,0.7564
+"Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enabling innovative applications across healthcare, finance, education, and transportation.",POSITIVE,0.9995
+The phone has an excellent camera but its battery life is disappointing.,NEGATIVE,0.9987
+"Oh great, my laptop crashed again. Just what I needed.",NEGATIVE,0.9437
+Can you help me complete this internship task?,NEGATIVE,0.9159
+I am extremely excited about learning new AI technologies!,POSITIVE,0.9998
+I miss my family very much.,NEGATIVE,0.9986
